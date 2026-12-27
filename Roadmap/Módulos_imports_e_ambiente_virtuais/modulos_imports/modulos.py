@@ -5,7 +5,7 @@
     # using type hints
 
 """
-1 - descrição com no minimo 3 caracteres ===== ok
+1 - descrição com no minimo 4 caracteres ===== ok
 2 - deacrição no maximo 20 caracteres ===== ok
 3 - sem espaçõs em branco no começo e no final da descrição ===== ok
 
