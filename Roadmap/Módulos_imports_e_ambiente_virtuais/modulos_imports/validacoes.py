@@ -25,7 +25,9 @@ def validar_descricao():
 
         if descricao_entre_4e20:
             return f"""Descrição: {descricao}\n\n CADASTRADO COM SUCESSO....."""
-        
+        else:
+            print(f"Descrição: [] {descricao} ] não e uma descrição aceita!")
+            continue
         
         
 
