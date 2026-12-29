@@ -10,4 +10,4 @@ dessa maneira eu importo somente uma função especifica e chamo direto pela fun
 from saudacoes import comprimentar
 
 nome = input("informe seu nome")
-comprimentar(nome)
+print(comprimentar(nome))
