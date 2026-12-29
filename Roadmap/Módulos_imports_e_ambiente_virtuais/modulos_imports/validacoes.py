@@ -29,6 +29,27 @@ def validar_descricao():
             print(f"Descrição: [] {descricao} ] não e uma descrição aceita!")
             continue
         
-        
+
+def valiodar_preco():
+    while True:
+        try:
+            preco = float(input("Preço:"))
+            if preco > 0 :
+                return f"preço: [{preco}] CADASTRADO COM SUCESSO......"
+            else:
+                print(f"insira somente numeros positivos [{preco}] não e um preço valido")
+        except ValueError as erro:
+            print(f"insira somente numeros, e use o ponto vem vez de virgula {erro}")
 
 
+def validar_quantidade():
+    while True:
+        try:
+            quantidade = int(input("Quantidade:"))
+            if quantidade > 0:
+                return f"Quantidade: [{quantidade}] CADASTRADO COM SUCESSO......"
+            else:
+                print(f"Quantidade: [{quantidade}] não e uma quantidade valida!")
+                continue
+        except ValueError as erro:
+            print(f"insira somente numeros inteiros, não colocar caracteres")
