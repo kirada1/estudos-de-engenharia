@@ -3,9 +3,12 @@
 # validar preço maior que zero; terceira, validar quantidade inteira positiva.
 # Depois cria o main_04 ponto py importando o módulo
 # validacoes e testando as três funções com valores válidos e valores inválidos.
-
+import subprocess
 import validacoes
-
-validacoes.validar_descricao()
-validacoes.valiodar_preco()
-validacoes.validar_quantidade()
+validacoes.menu()
+decricao = validacoes.validar_descricao()
+preco = validacoes.validar_preco()
+quantidade = validacoes.validar_quantidade()
+subprocess.run("clear")
+validacoes.retornos(decricao[0],preco[0],quantidade[0])
+print(f"""\nDescrição: {decricao[1]}\nPreço: {preco[1]}\nQuantidade: {quantidade[1]}""")

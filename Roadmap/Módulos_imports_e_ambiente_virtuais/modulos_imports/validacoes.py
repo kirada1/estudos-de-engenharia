@@ -12,10 +12,17 @@
 # 1- descrição não pode ser vazia
 # 2- descrição não pode ter caracters vazios no começo e no final e tambem não pode conter somente espaços 
 # 3- tem que conter mais de 4 caracteres e menos de 20
+def menu():
+    print(f"{15*"="} Painel de cadastro {15*"="}\n")
 
-def validar_descricao():
+def retornos(descrição:bool, preco:bool, quantidade:bool) ->None :
+    if descrição and preco and quantidade:
+        print(f"CADASTRADOS COM SUCESSO.....")
+    else:
+        print("PROBLEMAS EM EFETUAR O CADASTRO......")
+
+def validar_descricao() -> list:
     while True:
-        print(f"{15*"="} Painel de cadastro {15*"="}\n")
         
         #  1 - 2
         # variavel que recebe a descrição do produto
@@ -24,30 +31,32 @@ def validar_descricao():
         descricao_entre_4e20 = 3 < len(descricao) <20
 
         if descricao_entre_4e20:
-            return f"""Descrição: {descricao}\n\n CADASTRADO COM SUCESSO....."""
+            
+            return [True,descricao]
         else:
             print(f"Descrição: [] {descricao} ] não e uma descrição aceita!")
             continue
         
 
-def valiodar_preco():
+def validar_preco() -> list:
     while True:
         try:
             preco = float(input("Preço:"))
             if preco > 0 :
-                return f"preço: [{preco}] CADASTRADO COM SUCESSO......"
+                return [True,preco]
             else:
                 print(f"insira somente numeros positivos [{preco}] não e um preço valido")
+                continue
         except ValueError as erro:
             print(f"insira somente numeros, e use o ponto vem vez de virgula {erro}")
 
 
-def validar_quantidade():
+def validar_quantidade() -> list:
     while True:
         try:
             quantidade = int(input("Quantidade:"))
             if quantidade > 0:
-                return f"Quantidade: [{quantidade}] CADASTRADO COM SUCESSO......"
+                return [True,quantidade]
             else:
                 print(f"Quantidade: [{quantidade}] não e uma quantidade valida!")
                 continue
