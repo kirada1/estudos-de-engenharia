@@ -7,6 +7,7 @@
 # criar um arquivo de validações = ok
 
 # criar uma função para validar descrição, se a descrição inserida e valida
+
 # OQUE VALIDAR
 # 1- descrição não pode ser vazia
 # 2- descrição não pode ter caracters vazios no começo e no final e tambem não pode conter somente espaços 
@@ -20,10 +21,12 @@ def validar_descricao():
         # variavel que recebe a descrição do produto
         descricao = input("Descrição: ").strip() # usando o strip para retirar espaços vazios no inicio e no final da descrição, e tirando espaços se o usuario tiver inserido somente espaços
         # validando se a descrição esta vazia
-        descricao_vazia = descricao == ""
         descricao_entre_4e20 = 3 < len(descricao) <20
 
-        if descricao_vazia and descricao_entre_4e20:
+        if descricao_entre_4e20:
             return f"""Descrição: {descricao}\n\n CADASTRADO COM SUCESSO....."""
+        
+        
+        
 
 
